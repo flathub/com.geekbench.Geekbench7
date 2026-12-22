@@ -31,15 +31,15 @@ modules:
       - type: file
         path: com.geekbench.Geekbench7.desktop
       - type: extra-data
-        url: https://cdn.geekbench.com/Geekbench-7.1.0-Linux.tar.gz
-        sha256: 411b72a9c851b69e6f91d390649d419e2e625f475e3983880169651ca27a8672
-        size: 484515924
+        url: https://cdn.geekbench.com/Geekbench-7.1.2-Linux.tar.gz
+        sha256: 95bf6b6daaa69114fec0f512220e2465600151bd75af799a6548dcf427247c5f
+        size: 484525786
         filename: Geekbench-Linux.tar.gz
         only-arches: [x86_64]
       - type: extra-data
-        url: https://cdn.geekbench.com/Geekbench-7.1.0-LinuxARMPreview.tar.gz
-        sha256: bb6abc61a68a9b33fecf1f3c0b800050dd76e93666a13eaabfa52cbd26ad3319
-        size: 419635785
+        url: https://cdn.geekbench.com/Geekbench-7.1.2-LinuxARMPreview.tar.gz
+        sha256: fb3a63ed06e22361d130de68b7783c29657d0753f826e402c3f3253a5690ad22
+        size: 419645654
         filename: Geekbench-Linux.tar.gz
         only-arches: [aarch64]
       # An "apply_extra" script gets automatically executed after "extra-data" are downloaded
